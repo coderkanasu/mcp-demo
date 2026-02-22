@@ -142,15 +142,6 @@ Copilot formats and presents the answer
 
 ---
 
-## Go Further
-
-| Guide | What's in it |
-|---|---|
-| [QUICK_START.md](docs/guides/QUICK_START.md) | Full setup walkthrough |
-| [ARCHITECTURE.md](docs/guides/ARCHITECTURE.md) | How the server is structured |
-| [PRODUCTION_READINESS.md](docs/guides/PRODUCTION_READINESS.md) | What to add before going live |
-| [TROUBLESHOOTING.md](docs/guides/TROUBLESHOOTING.md) | Common issues and fixes |
-
 **Want to extend it?**
 - Add a new tool: create a class in `mcp_server/tools/`, register it in `server.py`
 - Use a real database: swap SQLite for PostgreSQL/MySQL in `sql_query_tool.py`
