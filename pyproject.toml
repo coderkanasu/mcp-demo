@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mcp-demo-server"
+version = "0.1.0"
+description = "GitHub Copilot MCP Demo - Execute Dynamic SQL Queries"
+readme = "README.md"
+requires-python = ">=3.12"
+authors = [
+    {name = "MCP Demo Team", email = "demo@example.com"}
+]
+dependencies = [
+    "mcp>=0.1.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "black",
+    "ruff",
+    "mypy",
+]
+
+[project.urls]
+Repository = "https://github.com/coderkanasu/mcp-demo"
+Documentation = "https://github.com/coderkanasu/mcp-demo#readme"

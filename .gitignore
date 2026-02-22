@@ -1,0 +1,21 @@
+# macOS
+.DS_Store
+
+# Keeli
+docs/ai_log.md
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+build/
+dist/
+.eggs/
+.env
+venv/
+env/
+.venv/
+
+.github/
+docs/
